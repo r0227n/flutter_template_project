@@ -7,7 +7,7 @@ Firebase・Sentry などのアカウントや設定ファイルは不要です�
 ## セットアップ
 
 SDK とツールの版数は `.mise.toml`、依存とコマンドはルート `pubspec.yaml` を正とします。
-Flutter 3.44.6 / Dart 3.12 系の Pub workspace に、`app` と `packages/design_system` を配置しています。
+Flutter 3.50.4 / Dart 3.14 系の Pub workspace に、`app` と `packages/design_system` を配置しています。
 
 ```sh
 mise install
@@ -77,7 +77,6 @@ Melos 同梱の公式 skill は Dart skills CLI で取得し、`.config/dart_ski
 ## 依存の方針
 
 既存の Riverpod generated Notifier、Freezed、GoRouter typed routes、Slang、SharedPreferences、Talker を使います。
-GoRouter builder は現在の生成 API と合わせて 4.3 系に制限しています。
 画像処理・カメラ・広告・認証・DB・Marionette・Patrol は、利用先アプリで必要になったときに追加します。
 開発依存の `analyzer` は条件付き import を含む依存境界テスト、
 `shared_preferences_platform_interface` は保存拒否と端末例外を再現する fake に使用します。

@@ -142,6 +142,13 @@ export 'package:app/application/models/private.dart';
     expect(
       dependencyViolation(
         'package:design_system/src/theme/app_theme.dart',
+        'package:material_ui/material_ui.dart',
+      ),
+      isNull,
+    );
+    expect(
+      dependencyViolation(
+        'package:design_system/src/theme/app_theme.dart',
         'package:app/application/application.dart',
       ),
       isNotNull,

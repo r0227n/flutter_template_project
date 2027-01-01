@@ -1,7 +1,7 @@
 import 'package:app/presentation/features/home/screens/home_screen.dart';
 import 'package:app/presentation/features/settings/screens/settings_screen.dart';
-import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 
 part 'routes.g.dart';
 

@@ -28,6 +28,7 @@ String? dependencyViolation(String owner, String dependency) {
     if (![
       'dart:',
       'package:flutter/',
+      'package:material_ui/',
       'package:design_system/',
       'package:theme_extensions_builder_annotation/',
     ].any(dependency.startsWith)) {

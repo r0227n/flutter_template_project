@@ -2,8 +2,8 @@ import 'package:app/core/gen/slang.g.dart';
 import 'package:app/presentation/features/settings/widgets/settings_save_feedback.dart';
 import 'package:app/presentation/features/settings/widgets/settings_selection_tile.dart';
 import 'package:app/presentation/shared/controllers/app_preferences_controller.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// アプリ全体で共有するテーマと言語を即時保存する画面。
 class SettingsScreen extends ConsumerWidget {

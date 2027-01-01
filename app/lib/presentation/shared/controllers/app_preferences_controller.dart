@@ -2,8 +2,8 @@ import 'package:app/application/application.dart';
 import 'package:app/core/gen/slang.g.dart';
 import 'package:app/core/localization/app_locale_resolver.dart';
 import 'package:app/presentation/dependencies/application_providers.dart';
-import 'package:flutter/material.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
 part 'app_preferences_controller.freezed.dart';

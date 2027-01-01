@@ -1,3 +1,6 @@
+// root scope 専用の composition helper であり、部分木では上書きしない。
+// ignore_for_file: riverpod_lint/scoped_providers_should_specify_dependencies
+
 import 'package:app/application/application.dart';
 import 'package:app/core/logger/error_reporter.dart';
 import 'package:app/core/logger/talker_integration.dart';

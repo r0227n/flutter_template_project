@@ -2,8 +2,8 @@ import 'package:app/application/errors/app_error_code.dart';
 import 'package:app/application/errors/app_exception.dart';
 import 'package:app/core/gen/slang.g.dart';
 import 'package:app/presentation/dependencies/observability_providers.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// 保存失敗を一度だけ報告し、画面が残っていれば再試行を促す。
 Future<void> saveSettingsWithFeedback(

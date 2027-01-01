@@ -1,7 +1,7 @@
 import 'package:app/core/gen/slang.g.dart';
 import 'package:app/presentation/navigation/routes.dart';
 import 'package:design_system/design_system.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// 新しいアプリの最初の feature として置き換えるホーム画面。
 class HomeScreen extends StatelessWidget {

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'app_preferences_controller.dart';
@@ -9,6 +9,7 @@ part of 'app_preferences_controller.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 T _$identity<T>(T value) => value;
 
 /// @nodoc
@@ -29,22 +30,33 @@ mixin _$AppPreferences {
 
   @override
   bool operator ==(Object other) {
+    final _this = this as AppPreferences;
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
             other is AppPreferences &&
-            (identical(other.locale, locale) || other.locale == locale) &&
-            (identical(other.themeMode, themeMode) ||
-                other.themeMode == themeMode) &&
-            (identical(other.isSaving, isSaving) ||
-                other.isSaving == isSaving));
+            (identical(other.locale, _this.locale) ||
+                other.locale == _this.locale) &&
+            (identical(other.themeMode, _this.themeMode) ||
+                other.themeMode == _this.themeMode) &&
+            (identical(other.isSaving, _this.isSaving) ||
+                other.isSaving == _this.isSaving));
   }
 
   @override
-  int get hashCode => Object.hash(runtimeType, locale, themeMode, isSaving);
+  int get hashCode {
+    final _this = this as AppPreferences;
+    return Object.hash(
+      runtimeType,
+      _this.locale,
+      _this.themeMode,
+      _this.isSaving,
+    );
+  }
 
   @override
   String toString() {
-    return 'AppPreferences(locale: $locale, themeMode: $themeMode, isSaving: $isSaving)';
+    final _this = this as AppPreferences;
+    return 'AppPreferences(locale: ${_this.locale}, themeMode: ${_this.themeMode}, isSaving: ${_this.isSaving})';
   }
 }
 
@@ -76,7 +88,7 @@ class _$AppPreferencesCopyWithImpl<$Res>
     Object? isSaving = null,
   }) {
     return _then(
-      _self.copyWith(
+      AppPreferences(
         locale: null == locale
             ? _self.locale
             : locale // ignore: cast_nullable_to_non_nullable
@@ -292,7 +304,9 @@ class _AppPreferences implements AppPreferences {
   }
 
   @override
-  int get hashCode => Object.hash(runtimeType, locale, themeMode, isSaving);
+  int get hashCode {
+    return Object.hash(runtimeType, locale, themeMode, isSaving);
+  }
 
   @override
   String toString() {

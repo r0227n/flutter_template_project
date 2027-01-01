@@ -5,7 +5,7 @@ import 'package:app/core/gen/slang.g.dart';
 import 'package:app/core/localization/app_locale_resolver.dart';
 import 'package:app/core/logger/talker_integration.dart';
 import 'package:app/presentation/navigation/app_router.dart';
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import 'package:go_router/go_router.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:talker_riverpod_logger/talker_riverpod_logger.dart';
@@ -34,6 +34,8 @@ Future<void> bootstrap() async {
     );
   } on Object catch (error, stackTrace) {
     talker.handle(error, stackTrace, 'Bootstrap failed');
+    // ProviderScope の構築前に失敗したため、Riverpod 非依存の再試行画面を起動する。
+    // ignore: riverpod_lint/missing_provider_scope
     runApp(const BootstrapFailureApp(onRetry: bootstrap));
   }
 }
