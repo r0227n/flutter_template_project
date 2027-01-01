@@ -1,10 +1,10 @@
-# Oshiki exec policy: Melos, Dart, Flutter, dprint, mise toolchain.
+# Flutter Template exec policy: Melos, Dart, Flutter, dprint, mise toolchain.
 # Matches AGENTS.md, pubspec.yaml melos scripts, and Entire session usage.
 
 prefix_rule(
     pattern = ["melos", "run", ["analyze", "test", "gen", "gen:slang", "analyze:slang", "get", "format"]],
     decision = "allow",
-    justification = "Standard Oshiki Melos scripts for CI-aligned development.",
+    justification = "Standard workspace Melos scripts for CI-aligned development.",
     match = [
         "melos run analyze",
         "melos run test",
@@ -39,7 +39,7 @@ prefix_rule(
 prefix_rule(
     pattern = ["dart", "analyze"],
     decision = "allow",
-    justification = "Static analysis for Oshiki Dart workspaces.",
+    justification = "Static analysis for Dart workspaces.",
     match = [
         "dart analyze --fatal-infos",
         "dart analyze app/lib/main.dart",
@@ -49,7 +49,7 @@ prefix_rule(
 prefix_rule(
     pattern = ["dart", "format"],
     decision = "allow",
-    justification = "Format Dart sources in Oshiki workspaces.",
+    justification = "Format Dart sources in Dart workspaces.",
     match = [
         "dart format app/lib/main.dart",
         "dart format lib test",
@@ -137,7 +137,7 @@ prefix_rule(
 prefix_rule(
     pattern = ["mise", "run", ["check:dprint", "analyze", "test", "quality", "format", "analyze-slang", "ci-check"]],
     decision = "allow",
-    justification = "Run Oshiki mise tasks aligned with .mise.toml.",
+    justification = "Run workspace mise tasks aligned with .mise.toml.",
     match = [
         "mise run check:dprint",
         "mise run analyze",

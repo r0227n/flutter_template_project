@@ -1,4 +1,4 @@
-# Oshiki exec policy: irreversible or destructive commands.
+# Flutter Template exec policy: irreversible or destructive commands.
 # Derived from Entire session logs (.entire/logs/, .entire/metadata/).
 
 prefix_rule(
@@ -52,7 +52,7 @@ prefix_rule(
     decision = "forbidden",
     justification = "Recursive deletion is forbidden. Use git clean or IDE instead.",
     match = [
-        "rm -rf /Users/r0227n/Dev/oshiki/app/build",
+        "rm -rf /Users/r0227n/Dev/flutter_template_project/app/build",
         "rm -rf app/build",
     ],
 )

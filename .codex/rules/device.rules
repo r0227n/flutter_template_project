@@ -1,10 +1,10 @@
-# Oshiki exec policy: device, simulator, and Marionette tooling.
+# Flutter Template exec policy: device, simulator, and Marionette tooling.
 # Aligns with .codex/config.toml MCP servers and environment.toml actions.
 
 prefix_rule(
     pattern = ["flutter", "run"],
     decision = "allow",
-    justification = "Run the Oshiki app on a device or simulator.",
+    justification = "Run the template app on a device or simulator.",
     match = [
         "flutter run -d iPhone",
         "flutter run --flavor dev --dart-define-from-file=.dart_define/development.json",
@@ -23,32 +23,32 @@ prefix_rule(
 prefix_rule(
     pattern = ["xcrun", "simctl"],
     decision = "allow",
-    justification = "Control the iOS simulator for Oshiki testing.",
+    justification = "Control the iOS simulator for simulator testing.",
     match = [
-        "xcrun simctl io booted screenshot /tmp/oshiki.png",
-        "xcrun simctl launch booted com.example.oshiki",
+        "xcrun simctl io booted screenshot /tmp/app.png",
+        "xcrun simctl launch booted com.example.app",
         "xcrun simctl install booted app/build/ios/Debug-iphonesimulator/Runner.app",
         "xcrun simctl listapps booted",
     ],
 )
 
 prefix_rule(
-    pattern = ["agent-mobile", "--session", "oshiki-spec"],
+    pattern = ["agent-mobile", "--session", "template-spec"],
     decision = "allow",
-    justification = "Oshiki iOS spec session for agent-mobile testing.",
+    justification = "Template iOS spec session for agent-mobile testing.",
     match = [
-        "agent-mobile --session oshiki-spec app list",
-        "agent-mobile --session oshiki-spec session show -f json",
+        "agent-mobile --session template-spec app list",
+        "agent-mobile --session template-spec session show -f json",
     ],
 )
 
 prefix_rule(
-    pattern = ["agent-mobile", "--session", "oshiki-android-spec"],
+    pattern = ["agent-mobile", "--session", "template-android-spec"],
     decision = "allow",
-    justification = "Oshiki Android spec session for agent-mobile testing.",
+    justification = "Template Android spec session for agent-mobile testing.",
     match = [
-        "agent-mobile --session oshiki-android-spec session show -f json",
-        "agent-mobile --session oshiki-android-spec snapshot -i",
+        "agent-mobile --session template-android-spec session show -f json",
+        "agent-mobile --session template-android-spec snapshot -i",
     ],
 )
 
