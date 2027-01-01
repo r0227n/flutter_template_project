@@ -1,7 +1,7 @@
 # Agent skills
 
 このリポジトリの project skill は `.agents/skills/` に置きます。
-設計・調査・レビュー・QA・PR の7 skill は Oshiki の進め方を参考に独自に記述し、
+設計・調査・レビュー・QA・PR などの独自 skill はこのテンプレートの進め方に合わせて記述し、
 Melos 公式 skill は Dart skills CLI で管理します。
 スキルの利用は、各 `SKILL.md` の description にある用途とユーザーの依頼範囲で判断します。
 
@@ -55,9 +55,9 @@ Melos を更新するときは pub コマンドで最新安定版に更新し、
 `--package melos` で対象を絞り、通常の setup・依存取得・CI では skill を自動更新しません。
 checkout に公式 skill と manifest が含まれるため、通常の開発で再インストールは不要です。
 
-## Oshiki からの調整
+## テンプレート向けの構成方針
 
-- `oshiki-clean-architecture` の責務・SSOT・DI の考え方を、ホームと設定だけの最小構成に適用。
+- `clean-architecture` の責務・SSOT・DI の考え方を、ホームと設定だけの最小構成に適用。
   設計検討とドメイン設計も現在の設計書・ADR に接続し、ダミーの業務モデルを追加しません。
 - レビューと不具合調査は、保存成功後の公開、SharedPreferences の失敗、非同期処理の順序と破棄を重点化。
 - dogfood はホーム・テーマ・言語・再起動時の復元に合わせ、利用できるブラウザや端末操作手段を使います。
@@ -72,7 +72,7 @@ checkout に公式 skill と manifest が含まれるため、通常の開発で
 
 7つの独自 skill は手動で管理し、変更時は本文と `agents/openai.yaml`、参照文書を一緒に更新します。
 独自 skill は dprint の対象です。名称と呼び出し名には `template-` を付けません。
-参照先はリポジトリ内の相対リンクとし、元の Oshiki checkout や特定ユーザーの絶対パスへ依存させません。
+参照先はリポジトリ内の相対リンクとし、別リポジトリの checkout や特定ユーザーの絶対パスへ依存させません。
 
 公式 skill の本文・付属ファイル・manifest は CLI の生成結果をそのままコミットし、手編集しません。
 `dprint.json` は `.agents/skills/melos-*/**` を除外して、上流の本文と contentHash の一致を保ちます。

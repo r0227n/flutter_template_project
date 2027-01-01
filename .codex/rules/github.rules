@@ -1,4 +1,4 @@
-# Oshiki exec policy: GitHub CLI (gh).
+# Flutter Template exec policy: GitHub CLI (gh).
 # External API access and repo mutations require approval.
 
 prefix_rule(

@@ -1,4 +1,4 @@
-# Oshiki exec policy: read-only exploration commands.
+# Flutter Template exec policy: read-only exploration commands.
 # Highest-frequency category in Entire session logs (rg, sed, find, etc.).
 
 prefix_rule(

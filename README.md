@@ -1,6 +1,6 @@
 # Flutter Template
 
-`oshiki` の命名と設計境界を、新規アプリのための最小構成にした Flutter テンプレートです。
+明確な命名と設計境界を備えた、新規アプリのための最小構成の Flutter テンプレートです。
 ホーム、テーマと言語の設定、永続化、翻訳、エラー報告を一通り動かせます。
 Firebase・Sentry などのアカウントや設定ファイルは不要です。
 
@@ -61,7 +61,7 @@ packages/design_system/          # テーマとトークンのみ
 ## Agent 向けの作業手順
 
 `.agents/skills/` に、設計・レビュー・不具合調査・ドメイン設計・画面 QA・PR 作成・Agent 文書整備の
-project skill を配置しています。Oshiki の手順を参考に、このテンプレートの構成と利用可能な機能に合わせて作成しています。
+project skill を配置しています。このテンプレートの構成と利用可能な機能に合わせて作成しています。
 Melos 同梱の公式 skill は Dart skills CLI で取得し、`.config/dart_skills/skills_config.json` で管理します。
 `mise run skills -- list` で管理対象を確認できます。
 用途と管理方針は [Agent skills](docs/agent-skills.md)、共通規約は [AGENTS.md](AGENTS.md) を参照してください。

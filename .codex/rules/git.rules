@@ -1,10 +1,10 @@
-# Oshiki exec policy: git read (allow) and write (prompt).
+# Flutter Template exec policy: git read (allow) and write (prompt).
 # Entire logs show frequent git status/diff; writes require explicit approval.
 
 prefix_rule(
     pattern = ["git", "status"],
     decision = "allow",
-    justification = "Read-only git status for Oshiki development.",
+    justification = "Read-only git status for workspace development.",
     match = [
         "git status --short",
         "git status --short app/lib/main.dart",
@@ -14,7 +14,7 @@ prefix_rule(
 prefix_rule(
     pattern = ["git", "diff"],
     decision = "allow",
-    justification = "Read-only git diff for Oshiki development.",
+    justification = "Read-only git diff for workspace development.",
     match = [
         "git diff -- app/lib/bootstrap.dart",
         "git diff --cached",
