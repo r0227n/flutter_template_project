@@ -1,8 +1,7 @@
 import 'package:app/core/gen/slang.g.dart';
 import 'package:app/core/localization/app_locale_resolver.dart';
 import 'package:design_system/design_system.dart';
-import 'package:flutter/material.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// ProviderScope の生成前に失敗した場合の再試行画面。
 class BootstrapFailureApp extends StatefulWidget {

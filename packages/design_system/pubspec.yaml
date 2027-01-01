@@ -4,14 +4,15 @@ version: 1.0.0
 publish_to: "none"
 
 environment:
-  sdk: ^3.12.0
-  flutter: 3.44.6
+  sdk: ^3.14.0
+  flutter: 3.50.4
 
 resolution: workspace
 
 dependencies:
   flutter:
     sdk: flutter
+  material_ui: ^1.14.0
   theme_extensions_builder_annotation: ^7.0.0
 
 dev_dependencies:

@@ -1,5 +1,5 @@
 import 'package:design_system/src/tokens/spacing.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:theme_extensions_builder_annotation/theme_extensions_builder_annotation.dart';
 
 part 'app_spacing_theme.g.theme.dart';

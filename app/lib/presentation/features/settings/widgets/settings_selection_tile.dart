@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// 設定値をスクロール可能な選択ダイアログで編集する。
 class SettingsSelectionTile<T> extends StatelessWidget {

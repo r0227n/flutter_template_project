@@ -1,5 +1,5 @@
 [tools]
-flutter = "3.44.6"
+flutter = "3.50.4"
 dprint = "0.49.0"
 
 [tasks.setup]

@@ -1,7 +1,7 @@
 import 'package:design_system/src/theme/extensions/app_radius_theme.dart';
 import 'package:design_system/src/theme/extensions/app_spacing_theme.dart';
 import 'package:design_system/src/tokens/colors.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// アプリの機能に依存しない Material 3 のテーマ。
 abstract final class AppTheme {
